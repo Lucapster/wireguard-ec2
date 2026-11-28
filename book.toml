@@ -1,0 +1,5 @@
+[book]
+title = "Deploying WireGuard on AWS EC2"
+authors = ["Workshop Guide"]
+language = "en"
+src = "src"
